@@ -1,0 +1,9 @@
+langchain
+langchain-google-genai
+langchain-experimental
+langgraph
+pandas
+streamlit
+python-dotenv
+tabulate
+google-generativeai

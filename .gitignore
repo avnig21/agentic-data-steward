@@ -1,0 +1,13 @@
+# Ignore the virtual environment folder
+venv/
+.venv/
+
+# Ignore environment variables (NEVER upload API keys)
+.env
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
+
+# Ignore temp files
+temp_uploaded.csv
